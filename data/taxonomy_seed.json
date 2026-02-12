@@ -1,0 +1,30 @@
+{
+    "issues": [
+        "App Crash/Force Close",
+        "Login/OTP Issues",
+        "Slow Loading Speed",
+        "Payment Failure",
+        "Refund Not Processed",
+        "Wrong Item Delivered",
+        "Food Quality - Stale/Cold",
+        "Delivery Partner Rude/Behavior",
+        "Delivery Late/Delayed",
+        "Map/Location Issue",
+        "Coupon/Discount Not Applied",
+        "Customer Support Unresponsive"
+    ],
+    "requests": [
+        "Dark Mode",
+        "More Payment Options",
+        "Schedule Order"
+    ],
+    "noise": [
+        "Good app",
+        "Nice",
+        "Best app",
+        "Worst app",
+        "Ok",
+        "Love it",
+        "Hate it"
+    ]
+}
